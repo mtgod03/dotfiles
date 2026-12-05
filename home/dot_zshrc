@@ -1,4 +1,7 @@
+setopt NO_LIST_BEEP
 setopt HIST_IGNORE_SPACE
+
+zstyle ':completion:*:default' menu select
 
 eval "$(sheldon source)"
 eval "$(mise activate zsh)"
