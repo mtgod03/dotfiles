@@ -3,4 +3,5 @@ idiomatic_version_file_enable_tools = ["node", "terraform"]
 
 [tools]
 java = "temurin-25"
+node = "lts"
 uv = "latest"
