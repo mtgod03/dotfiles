@@ -1,0 +1,17 @@
+[user]
+	name = mtgod03
+	email = 115476596+mtgod03@users.noreply.github.com
+{% if os() == "linux" -%}
+[credential]
+	helper = /mnt/c/Program\ Files/Git/ucrt64/bin/git-credential-manager.exe
+{% endif -%}
+[core]
+	autocrlf = input
+	longpaths = true
+	symlinks = true
+[init]
+	defaultBranch = main
+[pull]
+	rebase = false
+[push]
+	autoSetupRemote = true

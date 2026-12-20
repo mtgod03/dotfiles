@@ -1,0 +1,8 @@
+[dotfile_groups.bash.entries]
+"~/.bashrc" = { mode = "template" }
+
+[dotfile_groups.claude-code.entries]
+"~/.claude/settings.json/shared" = { merge = true }
+
+[dotfile_groups.git.entries]
+"~/.gitconfig" = { mode = "template" }

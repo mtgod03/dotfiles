@@ -1,0 +1,3 @@
+{% if os() == "windows" -%}
+chcp.com 65001 > /dev/null
+{% endif -%}
