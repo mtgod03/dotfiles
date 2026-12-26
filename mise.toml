@@ -6,3 +6,6 @@
 
 [dotfile_groups.git.entries]
 "~/.gitconfig" = { mode = "template" }
+
+[dotfile_groups.wsl.entries]
+"~/.wslconfig/shared" = { merge = true, format = "ini" }
