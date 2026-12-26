@@ -1,7 +1,7 @@
 [user]
 	name = mtgod03
 	email = 115476596+mtgod03@users.noreply.github.com
-{% if os() == "linux" -%}
+{% if os() == "linux" and env.WSL_DISTRO_NAME is defined -%}
 [credential]
 	helper = /mnt/c/Program\ Files/Git/ucrt64/bin/git-credential-manager.exe
 {% endif -%}
