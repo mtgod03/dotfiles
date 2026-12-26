@@ -1,3 +1,24 @@
+[bootstrap]
+# 誤って不要な group が適用されないよう空配列にしておく
+# config.local.toml で上書きする
+dotfile_groups = []
+
+[dotfile_groups.bash.entries]
+"~/.bashrc" = { mode = "template" }
+
+[dotfile_groups.claude-code.entries]
+"~/.claude/settings.json/shared" = { merge = true }
+
+[dotfile_groups.git.entries]
+"~/.gitconfig" = { mode = "template" }
+
+[dotfile_groups.mise]
+# mise の設定は mise bootstrap でリンクされるので mise dot apply では管理しない
+exclude = ["*"]
+
+[dotfile_groups.wsl.entries]
+"~/.wslconfig/shared" = { merge = true, format = "ini" }
+
 [settings]
 env_file = ".env"
 
