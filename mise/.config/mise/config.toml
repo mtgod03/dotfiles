@@ -24,6 +24,8 @@ exclude = ["*"]
 
 [settings]
 env_file = ".env"
+minimum_release_age = "7d"
+self_update.auto = true
 
 [tools]
 java = "temurin-25"
