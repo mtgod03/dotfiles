@@ -1,5 +1,4 @@
 brew "aqua"
-brew "chezmoi"
 brew "fzf"
 brew "gh"
 brew "jq"
