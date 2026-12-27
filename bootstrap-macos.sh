@@ -20,7 +20,23 @@ defaults -currentHost write com.apple.controlcenter BatteryShowPercentage -bool 
 defaults write com.apple.dock tilesize -int 40
 
 # デスクトップのアイコンをグリッドに沿うようにする
-plutil -replace 'DesktopViewSettings.IconViewSettings.arrangeBy' -string 'grid' ~/Library/Preferences/com.apple.finder.plist
+# 設定対象は arrangeBy だが arrangeBy のみを設定すると再起動時に設定が元に戻る
+plutil -replace 'DesktopViewSettings.IconViewSettings' -json '{
+  "arrangeBy": "grid",
+  "backgroundColorBlue": 1,
+  "backgroundColorGreen": 1,
+  "backgroundColorRed": 1,
+  "backgroundType": 0,
+  "gridOffsetX": 0,
+  "gridOffsetY": 0,
+  "gridSpacing": 54,
+  "iconSize": 64,
+  "labelOnBottom": true,
+  "showIconPreview": true,
+  "showItemInfo": false,
+  "textSize": 12,
+  "viewOptionsVersion": 1
+}' ~/Library/Preferences/com.apple.finder.plist
 
 # Finder のデフォルト表示をカラム形式にする
 # （すでに存在しているディレクトリは個別に表示形式を記録しているため、この設定は反映されない）
