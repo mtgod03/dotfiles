@@ -3,6 +3,9 @@
 # config.local.toml で上書きする
 dotfile_groups = []
 
+# winget はインストールスコープを制御したい可能性があるのでここでは管理しない
+[bootstrap.packages]
+
 [dotfile_groups.bash.entries]
 "~/.bashrc" = { mode = "template" }
 
