@@ -28,4 +28,4 @@ env_file = ".env"
 [tools]
 java = "temurin-25"
 node = "lts"
-uv = "latest"
+uv = { version = "latest", postinstall = "uv python install --default" }
