@@ -56,3 +56,7 @@
    ```sh
    mise dot apply
    ```
+
+## 関連ドキュメント
+
+OS 固有の手順などは [Wiki](https://github.com/mtgod03/dotfiles/wiki) を参照。
